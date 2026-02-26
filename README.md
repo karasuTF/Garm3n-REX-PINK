@@ -1,7 +1,3 @@
-# Garm3n-REX
+# Garm3n-REX-PINK
 
-**[SCREENSHOTS ALBUM](https://imgur.com/a/GLD5e)** 
-
-**[INSTALLATION](https://imgur.com/a/w3Ah6)**
-
-![](https://i.imgur.com/bn4FzII.jpg)
+![](https://imgur.com/a/rM6VVsh)
