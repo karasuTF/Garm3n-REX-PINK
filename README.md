@@ -1,3 +1,3 @@
 # Garm3n-REX-PINK
 
-![](https://imgur.com/a/rM6VVsh)
+![](https://i.imgur.com/nMZcKfJ.jpeg)
